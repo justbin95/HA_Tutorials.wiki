@@ -210,3 +210,4 @@ Node-RED 是构建物联网应用程序的一个强大工具，其重点是简�
 
 至此，Home Assistant的基础配置基本完成。接下来就可接入设备了。更多内容我们以后再讲。
 
+](https://github.com/justbin95/HA-Supervised/blob/main/README.md)](https://github.com/justbin95/HA-Supervised/blob/main/README.md)](https://github.com/justbin95/HA-Supervised/blob/main/README.md)
