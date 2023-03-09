@@ -1,5 +1,7 @@
 # 万物皆可Home Assistant 教你把各种设备接入HA
 
+配合[视频教程](https://www.bilibili.com/video/BV1fT411h778)食用更佳！
+
 废话不多说，本期教程教大家把常见的智能家居平台设备接入Home Assistant（以下简称 HA），包括米家、Aqara Home、涂鸦，以及其他支持HomeKit的设备。其他平台因为我没相应设备，就烦请大家多搜搜教程啦，推荐一个论坛“[瀚思彼岸](https://bbs.hassbian.com)”。
 
 以下是部分智能平台的接入方法，我这里就具体讲前五种。
