@@ -184,7 +184,7 @@ HA的安装我[之前的视频](https://www.bilibili.com/video/BV1DU4y1m74Z)讲�
 
 M1S:
 
-```bash
+```shell
 cd /tmp && wget -O /tmp/curl "http://master.dl.sourceforge.net/project/mgl03/bin/curl?viasf=1" && chmod a+x /tmp/curl
 /tmp/curl -s -k -L -o /tmp/m1s_update.sh https://raw.githubusercontent.com/niceboygithub/AqaraM1SM2fw/main/modified/M1S/m1s_update.sh
 chmod a+x /tmp/m1s_update.sh && /tmp/m1s_update.sh
@@ -192,7 +192,7 @@ chmod a+x /tmp/m1s_update.sh && /tmp/m1s_update.sh
 
 P3:
 
-```bash
+```shell
 cd /tmp && wget -O /tmp/curl "http://master.dl.sourceforge.net/project/mgl03/bin/curl?viasf=1" && chmod a+x /tmp/curl
 /tmp/curl -s -k -L -o /tmp/p3_update.sh https://raw.githubusercontent.com/niceboygithub/AqaraM1SM2fw/main/modified/P3/p3_update.sh
 chmod a+x /tmp/p3_update.sh && /tmp/p3_update.sh
